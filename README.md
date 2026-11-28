@@ -130,6 +130,10 @@ M1 submits the project by the team target of 29 November, subject to instructor 
 2. Run `jupyter lab` and open your notebook in its member folder.
 3. Run cells from top to bottom. The project folder is two levels above the member folder.
 
+### Sample workflow (Week 1)
+
+Use the sample sections of the eight notebooks below. The M4 sample selects three homes from the full raw file.
+
 | Member | Notebook | Input | Sample output |
 |---|---|---|---|
 | M2 | prepare_hourly_data.ipynb | data/pilot/half_hour_sample.csv | data/pilot/hourly_sample.csv |
@@ -163,21 +167,18 @@ https://www.kaggle.com/datasets/jeanmidev/smart-meters-in-london
 Local names describe the files; source data and CSV column names have not changed.
 Keep source attribution and original license information with the shared dataset package.
 
-## What members create next
+## Full-data workflow (Week 2 handoffs)
 
-The notebooks currently contain sample work. The weekly tasks extend it to the shared dataset:
+Place the project's raw and pilot files in the paths above. Use the committed household split and split rules. From each member folder, start a fresh kernel and run the existing notebooks in the sample table's order. Running all cells also produces the later validation outputs.
 
-- M2: data/processed/hourly_readings.csv.
-- M3: data/processed/prediction_inputs.csv and prediction_input_counts.csv.
-- M4: results/validation_scores.csv and validation_predictions.csv; then test_scores.csv and test_predictions.csv.
-- M5: figures/hourly_consumption.png, hourly_distribution.png, daily_profile.png,
-  validation_prediction_example.png and the final comparison chart or table.
-- M6: reports/project_report.docx and project_report.pdf, or the existing editable report format and its PDF.
-- M7: slides/project_presentation.pptx and project_presentation.pdf.
-- M1: review shared outputs and submit the final package.
+| Step | Notebook(s) | Input and output to check |
+|---|---|---|
+| 1. M2 prepares hours | `prepare_hourly_data.ipynb` | Read the raw readings and selected IDs. Open `data/processed/hourly_readings.csv`: 2,628,000 home-hours, including 18,655 missing kWh values. |
+| 2. M3 builds and checks inputs | `prepare_prediction_inputs.ipynb`, then `check_input_examples.ipynb`, then `check_five_rows.ipynb` | Build from M2’s full hourly CSV and the development split. Open `data/processed/prediction_inputs.csv` and `prediction_input_counts.csv` in the same folder. Expect 1,392,091 TRAIN, 349,127 VALIDATION and 343,514 TEST input rows. The invented cases and raw lookups check time matching and gaps. |
+| 3. M4 predicts and scores | `predict_consumption.ipynb`, then `calculate_prediction_errors.ipynb` | Read M3’s full inputs. The first notebook writes `results/validation_predictions.csv`; the second reads it and writes `results/validation_scores.csv`. Both Week 2 baselines score the same 349,127 home-hours. A full run adds the Week 3 regression row. |
+| 4. M5 plots | `plot_consumption.ipynb`, then `plot_daily_profile.ipynb` | Read M2’s full hourly CSV and the development split for the three TRAIN charts in `figures/`. The Week 3 section also reads M4’s saved regression predictions, so run M4 first. |
 
-Do not create empty result CSVs. They will be saved by the notebooks during the assigned work.
-One member edits each notebook. Members can read each other's shared outputs during the week.
+To check a handoff, open the named output before starting the next notebook. If a cell fails, give its owner the notebook name, failing cell and error message. After the fix, rerun the producing notebook and its downstream readers.
 
 ## Evaluation rules
 
