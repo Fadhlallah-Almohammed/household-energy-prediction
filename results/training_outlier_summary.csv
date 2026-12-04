@@ -1,0 +1,13 @@
+measure,value
+grid_rows,1399680.0
+measured,1398898.0
+missing,782.0
+measured_zeros,8430.0
+negative,0.0
+q1_kwh,0.133
+q3_kwh,0.526
+upper_fence_kwh,1.1155
+flagged_high,125450.0
+flagged_pct,8.967773204336556
+households_with_flags,228.0
+max_kwh,11.062
