@@ -1,0 +1,5 @@
+period,grid_rows,rows_kept,excluded_missing_target,excluded_missing_lag_1h,excluded_missing_lag_24h
+TRAIN,1399680,1392091,782,547,6260
+VALIDATION,351360,349127,1806,75,352
+TEST,351360,343514,7221,91,534
+TOTAL,2102400,2084732,9809,713,7146
