@@ -1,0 +1,5 @@
+/data/raw/
+/data/processed/*
+!/data/processed/prediction_input_counts.csv
+/results/*_predictions.csv
+/figures/*_caption.txt

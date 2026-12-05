@@ -1,0 +1,11 @@
+method,parameters,validation_f1
+logistic_regression,"{""C"": 0.01, ""class_weight"": null}",0.6492356725491354
+logistic_regression,"{""C"": 0.01, ""class_weight"": ""balanced""}",0.7238654816072894
+logistic_regression,"{""C"": 1.0, ""class_weight"": null}",0.6494738161785854
+logistic_regression,"{""C"": 1.0, ""class_weight"": ""balanced""}",0.7238534531226694
+decision_tree,"{""max_depth"": 3, ""min_samples_leaf"": 400}",0.6822842546980478
+decision_tree,"{""max_depth"": 6, ""min_samples_leaf"": 200}",0.7093105605863708
+decision_tree,"{""max_depth"": 10, ""min_samples_leaf"": 100}",0.7109487450136397
+random_forest,"{""max_depth"": 5, ""min_samples_leaf"": 100}",0.7067644164807295
+random_forest,"{""max_depth"": 9, ""min_samples_leaf"": 50}",0.7112161375389568
+random_forest,"{""max_depth"": 13, ""min_samples_leaf"": 25}",0.711987545407369
