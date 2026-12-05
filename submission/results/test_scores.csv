@@ -1,0 +1,4 @@
+task_id,split,rule,n_total,n_missing_target,n_missing_prediction,n_scored,mae_kwh,rmse_kwh
+M4-W4,TEST,previous_hour,343514,0,0,343514,0.21240428046600723,0.4446482704256081
+M4-W4,TEST,previous_day,343514,0,0,343514,0.2621332143668089,0.5235054296528515
+M4-W4,TEST,linear_regression,343514,0,0,343514,0.20147220627641865,0.38237472111911014

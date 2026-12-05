@@ -1,0 +1,4 @@
+method,parameters,validation_f1,best_validation_f1
+logistic_regression,"{""C"": 0.01, ""class_weight"": ""balanced""}",0.7238654816072894,True
+decision_tree,"{""max_depth"": 10, ""min_samples_leaf"": 100}",0.7109487450136397,False
+random_forest,"{""max_depth"": 13, ""min_samples_leaf"": 25}",0.711987545407369,False
