@@ -6,7 +6,7 @@ The final report is in `CIS517_Project_Report.pdf`. Its tables and figures use t
 
 From the shared Drive archive `household_energy_drive_files.zip`, copy `half_hour_readings_2013.csv`, `household_metadata.csv`, and `selected_household_ids.csv` into `submission/data/raw/`.
 
-Install the packages with Python 3.12 using `python -m pip install -r requirements.txt`. From this folder, run `jupyter lab`. Open `notebooks/submission/` and run all cells in each notebook in numerical order.
+Install the packages with Python 3.12 using `python -m pip install -r requirements.txt`. From this folder, run `jupyter lab`. Open `notebooks/submission/` and run all cells in each notebook in numerical order. Notebook 01 sets up the output folders and also saves the training hours used by Notebook 04.
 
 | Notebook | Work |
 | --- | --- |
