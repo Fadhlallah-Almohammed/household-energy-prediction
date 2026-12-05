@@ -180,6 +180,18 @@ Place the project's raw and pilot files in the paths above. Use the committed ho
 
 To check a handoff, open the named output before starting the next notebook. If a cell fails, give its owner the notebook name, failing cell and error message. After the fix, rerun the producing notebook and its downstream readers.
 
+## Final analysis and classification
+
+Use the same prepared hourly file and prediction inputs as the forecasting workflow.
+
+1. Open `notebooks/M3/summarize_energy_data.ipynb` from its member folder. It summarizes TRAIN attributes and checks high readings using a TRAIN-only upper IQR fence. It writes the `training_*.csv` evidence tables to `results/`.
+2. Open `notebooks/M4/classify_high_usage.ipynb` from its member folder after the forecast prediction CSVs are available in `results/`. It verifies the input joins against those files, tunes logistic regression, a decision tree and a random forest on VALIDATION, and saves the selected settings and TEST results in `results/classification_*.csv`.
+3. Open `notebooks/M5/plot_final_test_scores.ipynb` from its member folder to generate `figures/final_test_comparison.png` from the existing forecast scores.
+
+The classification target uses the 75th percentile of complete TRAIN targets. The cutoff is 0.526 kWh in the saved run. High-use F1 selects settings on VALIDATION. The classifier table and the kWh forecast table describe different outcomes.
+
+The added notebooks were verified with Python 3.12.16, pandas 2.2.3, NumPy 2.3.5, scikit-learn 1.8.0 and Matplotlib 3.10.8. The existing project requirements and forecasting results are retained.
+
 ## Evaluation rules
 
 Use the fixed 240 development homes. TRAIN is Jan-Aug 2013, VALIDATION Sep-Oct and TEST Nov-Dec.
